@@ -2,4 +2,4 @@
 
 ## Parenting
 
-* [Digital media and monitoring](Parenting | Digital media and monitoring)
+* [Digital media and monitoring](Parenting-|-Digital-media-and-monitoring)
