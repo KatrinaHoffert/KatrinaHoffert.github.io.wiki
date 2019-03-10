@@ -1,0 +1,1 @@
+Disclaimer: all writing here represents solely my own opinion and does not reflect those of my employer, friends, partner, or anyone else. When I mention others in writing, it is solely my interpretation of them and may not reflect their actual beliefs. As well, information may become outdated. Being edited recently is not a guarantee that something is up-to-date.
