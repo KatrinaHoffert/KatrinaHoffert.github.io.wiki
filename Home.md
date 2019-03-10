@@ -1,5 +1,3 @@
 For the longest time, I thought about making a blog or something to keep track of all my personal opinions and other thoughts. Sometimes it's stuff I want to just flesh out over time in writing. Sometimes I want to just have something I can share (I especially found that in writing dating profiles or the like -- I'd want to go into more depth but can't without being excessively long).
 
-So this is my public repository for personal writing. A disclaimer that all writing here represents solely my own opinion and does not reflect those of my employer, friends, partner, or anyone else. When I mention others in writing, it is solely my interpretation of them and may not reflect their actual beliefs. As well, information may become outdated. Being edited recently is not a guarantee that something is up-to-date.
-
-Discussion, questions, arguments, and amendments can be directed to the [issues](https://github.com/KatrinaHoffert/KatrinaHoffert.github.io/issues).
+So this is my public repository for personal writing. Discussion, questions, arguments, and amendments can be directed to the [issues](https://github.com/KatrinaHoffert/KatrinaHoffert.github.io/issues).
